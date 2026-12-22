@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="CineMatch helps you find movies you will actually enjoy.">
+    <title>Home | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html" aria-current="page">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero backdrop bd-avengers-doomsday snap-section" id="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <div class="hero-text">
+              <p class="eyebrow">Featured today · In cinemas 18 December 2026</p>
+              <h1>Avengers: Doomsday</h1>
+              <p class="tagline">Earth's mightiest heroes unite against Victor von Doom. Find out who is in it, then pick what to watch before and after.</p>
+              <div class="hero-actions">
+                <a class="btn btn-gold" href="details.html#avengers-doomsday">View Details</a>
+                <a class="btn" href="browse.html">Browse Movies</a>
+                <a class="btn" href="recommendations.html">Get Recommendations</a>
+              </div>
+            </div>
+            <div class="hero-poster">
+              <div class="poster">
+                <img src="images/avengers-doomsday.jpg" alt="Poster of Avengers: Doomsday" width="440" height="660" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section snap-section" id="featured">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Featured Movies</h2>
+              <p class="section-intro">Hand-picked movies to start with. Choose a title on the left to see its story.</p>
+            </div>
+            <a class="btn btn-small" href="recommendations.html">More picks</a>
+          </div>
+          <div class="playlist">
+            <input type="radio" class="playlist-radio" name="featured" id="featured-1" checked>
+            <input type="radio" class="playlist-radio" name="featured" id="featured-2">
+            <input type="radio" class="playlist-radio" name="featured" id="featured-3">
+            <input type="radio" class="playlist-radio" name="featured" id="featured-4">
+            <input type="radio" class="playlist-radio" name="featured" id="featured-5">
+            <ol class="playlist-list">
+              <li class="playlist-item">
+                <label for="featured-1">
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/inception.jpg" alt="Poster of Inception" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Inception</strong>
+                    <small>★ 8.8 · 2010 · Sci-Fi, Action</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="featured-2">
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/the-dark-knight.jpg" alt="Poster of The Dark Knight" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>The Dark Knight</strong>
+                    <small>★ 9.0 · 2008 · Action, Crime</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="featured-3">
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/whiplash.jpg" alt="Poster of Whiplash" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Whiplash</strong>
+                    <small>★ 8.5 · 2014 · Drama</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="featured-4">
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/interstellar.jpg" alt="Poster of Interstellar" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Interstellar</strong>
+                    <small>★ 8.7 · 2014 · Sci-Fi, Drama</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="featured-5">
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/thunderbolts.jpg" alt="Poster of Thunderbolts*" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Thunderbolts*</strong>
+                    <small>★ 7.5 · 2025 · Action</small>
+                  </span>
+                </label>
+              </li>
+            </ol>
+            <div class="playlist-panels">
+              <article class="playlist-panel backdrop bd-inception">
+                <div class="panel-text">
+                  <p class="eyebrow">Featured pick</p>
+                  <h3>Inception</h3>
+                  <p class="meta">2010 · Sci-Fi, Action, Thriller · Directed by Christopher Nolan</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.8 / 10</span>
+                  </p>
+                  <p>A skilled thief who steals secrets from inside dreams is offered one last job: plant an idea in a target&#x27;s mind instead of taking one.</p>
+                  <a class="btn" href="details.html#inception">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-the-dark-knight">
+                <div class="panel-text">
+                  <p class="eyebrow">Featured pick</p>
+                  <h3>The Dark Knight</h3>
+                  <p class="meta">2008 · Action, Crime, Thriller · Directed by Christopher Nolan</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>9.0 / 10</span>
+                  </p>
+                  <p>Batman faces the Joker, a criminal who loves chaos and pushes both Gotham and its hero to the edge of everything they believe in.</p>
+                  <a class="btn" href="details.html#the-dark-knight">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-whiplash">
+                <div class="panel-text">
+                  <p class="eyebrow">Featured pick</p>
+                  <h3>Whiplash</h3>
+                  <p class="meta">2014 · Drama · Directed by Damien Chazelle</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.5 / 10</span>
+                  </p>
+                  <p>A young jazz drummer enrolls at a top music school and meets a teacher whose extreme methods push him toward greatness, or breaking point.</p>
+                  <a class="btn" href="details.html#whiplash">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-interstellar">
+                <div class="panel-text">
+                  <p class="eyebrow">Featured pick</p>
+                  <h3>Interstellar</h3>
+                  <p class="meta">2014 · Sci-Fi, Drama · Directed by Christopher Nolan</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.7 / 10</span>
+                  </p>
+                  <p>With Earth running out of food, a former pilot leads a crew through a wormhole in search of a new home, leaving his young daughter behind.</p>
+                  <a class="btn" href="details.html#interstellar">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-thunderbolts">
+                <div class="panel-text">
+                  <p class="eyebrow">Featured pick</p>
+                  <h3>Thunderbolts*</h3>
+                  <p class="meta">2025 · Action · Directed by Jake Schreier</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>7.5 / 10</span>
+                  </p>
+                  <p>A group of misfit antiheroes is locked in a vault and forced to work together on a mission that may be a trap meant for all of them.</p>
+                  <a class="btn" href="details.html#thunderbolts">View Details</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section section-alt snap-section" id="top-rated">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Top Rated Right Now</h2>
+              <p class="section-intro">The highest-rated movies on CineMatch. Scroll sideways to see more.</p>
+            </div>
+            <a class="btn btn-small" href="top-rated.html">Full Top 10</a>
+          </div>
+          <ul class="row-scroll">
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#the-shawshank-redemption">
+                  <div class="poster">
+                    <img src="images/the-shawshank-redemption.jpg" alt="Poster of The Shawshank Redemption" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">9.3</span>
+                    </p>
+                    <h3>The Shawshank Redemption</h3>
+                    <p class="meta">1994 · Drama, Crime</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#the-godfather">
+                  <div class="poster">
+                    <img src="images/the-godfather.jpg" alt="Poster of The Godfather" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">9.2</span>
+                    </p>
+                    <h3>The Godfather</h3>
+                    <p class="meta">1972 · Crime, Drama</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#the-dark-knight">
+                  <div class="poster">
+                    <img src="images/the-dark-knight.jpg" alt="Poster of The Dark Knight" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">9.0</span>
+                    </p>
+                    <h3>The Dark Knight</h3>
+                    <p class="meta">2008 · Action, Crime</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#the-return-of-the-king">
+                  <div class="poster">
+                    <img src="images/the-return-of-the-king.jpg" alt="Poster of The Lord of the Rings: The Return of the King" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">9.0</span>
+                    </p>
+                    <h3>The Lord of the Rings: The Return of the King</h3>
+                    <p class="meta">2003 · Fantasy, Action</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#fight-club">
+                  <div class="poster">
+                    <img src="images/fight-club.jpg" alt="Poster of Fight Club" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">8.8</span>
+                    </p>
+                    <h3>Fight Club</h3>
+                    <p class="meta">1999 · Drama, Thriller</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#inception">
+                  <div class="poster">
+                    <img src="images/inception.jpg" alt="Poster of Inception" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">8.8</span>
+                    </p>
+                    <h3>Inception</h3>
+                    <p class="meta">2010 · Sci-Fi, Action</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#the-matrix">
+                  <div class="poster">
+                    <img src="images/the-matrix.jpg" alt="Poster of The Matrix" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">8.7</span>
+                    </p>
+                    <h3>The Matrix</h3>
+                    <p class="meta">1999 · Sci-Fi, Action</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#interstellar">
+                  <div class="poster">
+                    <img src="images/interstellar.jpg" alt="Poster of Interstellar" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">8.7</span>
+                    </p>
+                    <h3>Interstellar</h3>
+                    <p class="meta">2014 · Sci-Fi, Drama</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="snap-section" id="genres">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">Explore by Genre</h2>
+              <p class="section-intro">Jump straight to the kind of movie you are in the mood for.</p>
+            </div>
+          </div>
+          <ul class="chip-list">
+            <li>
+              <a class="chip" href="genres.html#action">Action</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#comedy">Comedy</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#drama">Drama</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#horror">Horror</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#sci-fi">Sci-Fi</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#romance">Romance</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#animation">Animation</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#thriller">Thriller</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#fantasy">Fantasy</a>
+            </li>
+            <li>
+              <a class="chip" href="genres.html#crime">Crime</a>
+            </li>
+          </ul>
+        </div>
+        <div class="split">
+          <article class="split-panel split-light">
+            <div class="split-text">
+              <p class="eyebrow">Sci-Fi</p>
+              <h3>Mind-bending Sci-Fi</h3>
+              <p>Dreams inside dreams, simulated worlds and journeys through space. Start with Inception, The Matrix and Interstellar.</p>
+              <a class="btn btn-dark" href="genres.html#sci-fi">View Sci-Fi</a>
+            </div>
+            <div class="poster">
+              <img src="images/inception.jpg" alt="Poster of Inception" width="440" height="660" loading="lazy">
+            </div>
+          </article>
+          <article class="split-panel split-navy backdrop bd-the-godfather">
+            <div class="split-text">
+              <p class="eyebrow">Crime and Drama</p>
+              <h3>Classics Worth Your Evening</h3>
+              <p>Powerful stories that still feel fresh. The Godfather and The Shawshank Redemption are a great place to begin.</p>
+              <a class="btn" href="genres.html#crime">View Crime and Drama</a>
+            </div>
+            <div class="poster">
+              <img src="images/the-godfather.jpg" alt="Poster of The Godfather" width="440" height="660" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section snap-section" id="new">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">New Releases</h2>
+              <p class="section-intro">The newest movies in our collection, from Thunderbolts* to this week's biggest opening.</p>
+            </div>
+            <a class="btn btn-small" href="new-releases.html">All New Releases</a>
+          </div>
+          <ul class="row-scroll">
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#avengers-doomsday">
+                  <div class="poster">
+                    <img src="images/avengers-doomsday.jpg" alt="Poster of Avengers: Doomsday" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">New</span>
+                    </p>
+                    <h3>Avengers: Doomsday</h3>
+                    <p class="meta">2026 · Action, Sci-Fi</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#street-fighter">
+                  <div class="poster">
+                    <img src="images/street-fighter.jpg" alt="Poster of Street Fighter" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">New</span>
+                    </p>
+                    <h3>Street Fighter</h3>
+                    <p class="meta">2026 · Action</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#spider-man-brand-new-day">
+                  <div class="poster">
+                    <img src="images/spider-man-brand-new-day.jpg" alt="Poster of Spider-Man: Brand New Day" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">New</span>
+                    </p>
+                    <h3>Spider-Man: Brand New Day</h3>
+                    <p class="meta">2026 · Action, Sci-Fi</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#the-odyssey">
+                  <div class="poster">
+                    <img src="images/the-odyssey.jpg" alt="Poster of The Odyssey" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">New</span>
+                    </p>
+                    <h3>The Odyssey</h3>
+                    <p class="meta">2026 · Fantasy, Action</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="movie-card">
+                <a class="card-link" href="details.html#thunderbolts">
+                  <div class="poster">
+                    <img src="images/thunderbolts.jpg" alt="Poster of Thunderbolts*" width="440" height="660" loading="lazy">
+                  </div>
+                  <div class="card-body">
+                    <p class="rating-line">
+                      <span class="star">★</span>
+                      <span class="rating-number">7.5</span>
+                    </p>
+                    <h3>Thunderbolts*</h3>
+                    <p class="meta">2025 · Action</p>
+                  </div>
+                </a>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="touch-section snap-section" id="cta">
+        <div class="container">
+          <div class="touch">
+            <div class="touch-form">
+              <h2>Not Sure What to Watch?</h2>
+              <p>Tell us your mood and we will point you to something good. Save your favourites to your watchlist and they will be waiting next time you visit.</p>
+              <div class="hero-actions">
+                <a class="btn btn-dark" href="recommendations.html">Get a Recommendation</a>
+                <a class="btn btn-dark" href="search.html">Search Movies</a>
+                <a class="btn btn-dark" href="suggest.html">Suggest a Movie</a>
+              </div>
+            </div>
+            <div class="poster-stack">
+              <div class="poster">
+                <img src="images/whiplash.jpg" alt="Poster of Whiplash" width="440" height="660" loading="lazy">
+              </div>
+              <div class="poster">
+                <img src="images/the-matrix.jpg" alt="Poster of The Matrix" width="440" height="660" loading="lazy">
+              </div>
+              <div class="poster">
+                <img src="images/fight-club.jpg" alt="Poster of Fight Club" width="440" height="660" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <nav class="dots" aria-label="Page sections">
+      <a href="#hero" aria-label="Top of page"></a>
+      <a href="#featured" aria-label="Featured movies"></a>
+      <a href="#top-rated" aria-label="Top rated"></a>
+      <a href="#genres" aria-label="Genres"></a>
+      <a href="#new" aria-label="New releases"></a>
+      <a href="#cta" aria-label="Recommendations"></a>
+    </nav>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+  </body>
+</html>

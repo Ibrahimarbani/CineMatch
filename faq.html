@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Answers to common questions about CineMatch.">
+    <title>FAQ and Help | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html" aria-current="true">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html" aria-current="page">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>FAQ and Help</h1>
+          <p>Quick answers to common questions about using CineMatch.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="faq-list">
+            <details>
+              <summary>What is CineMatch?</summary>
+              <p>CineMatch is a movie recommendation website. You can browse movies, search, explore genres, compare titles and save a watchlist.</p>
+            </details>
+            <details>
+              <summary>Do I need an account?</summary>
+              <p>No. The login and sign-up pages are layouts only. Everything works without an account.</p>
+            </details>
+            <details>
+              <summary>How do I search for a movie?</summary>
+              <p>Open the Search page and start typing a title, an actor's name or a keyword. Results update as you type.</p>
+            </details>
+            <details>
+              <summary>How do I save a movie to my watchlist?</summary>
+              <p>Find the movie on the Search page and press Add to Watchlist. Open the Watchlist page to see everything you saved.</p>
+            </details>
+            <details>
+              <summary>Where is my watchlist stored?</summary>
+              <p>In your own browser using localStorage. It stays after a refresh, but it is not shared with other browsers or devices, and clearing site data removes it.</p>
+            </details>
+            <details>
+              <summary>Are my ratings and reviews saved?</summary>
+              <p>No. The Ratings and Reviews page is a form layout only, so nothing you type is stored.</p>
+            </details>
+            <details>
+              <summary>Can I watch movies on CineMatch?</summary>
+              <p>No. CineMatch helps you decide what to watch. It does not stream movies or trailers.</p>
+            </details>
+            <details>
+              <summary>Why do some movies show New instead of a rating?</summary>
+              <p>Very recent releases have not been rated yet. They get a score once enough people have seen them.</p>
+            </details>
+            <details>
+              <summary>How can I suggest a movie?</summary>
+              <p>Use the Suggest a Movie page. It is a form layout for this project, so suggestions are not stored.</p>
+            </details>
+            <details>
+              <summary>Does the website work on a phone?</summary>
+              <p>Yes. The layout adapts to phones, tablets and computers, and the menu collapses on small screens.</p>
+            </details>
+          </div>
+          <p class="form-note">Still stuck? Send us a message from the About and Contact page.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+  </body>
+</html>

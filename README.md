@@ -1,39 +1,62 @@
-CineMatch — ICT Website Project
+# CineMatch – Movie Recommendation Website
 
-A 17-page movie recommendation website built with plain HTML, CSS and JavaScript.
+CineMatch is a 17-page movie recommendation website built for an Information and Communication Technology (ICT) group project using HTML, CSS, and plain JavaScript.
 
- Run it
-1. Extract the ZIP file.
-2. Open `index.html` in a modern browser.
-3. Use the navigation menu to visit all pages.
+## Features
 
- Pages
-1. Home — `index.html`
-2. Browse Movies — `browse.html`
-3. Movie Details — `movie-details.html`
-4. Search — `search.html` (JavaScript)
-5. Genres — `genres.html`
-6. Recommendations — `recommendations.html`
-7. Watchlist — `watchlist.html` (JavaScript)
-8. Ratings and Reviews — `reviews.html`
-9. About and Contact — `about.html`
-10. Login / Sign Up — `login.html`
-11. Top Rated — `top-rated.html`
-12. New Releases — `new-releases.html`
-13. Compare Movies — `compare.html`
-14. Actors and Directors — `people.html`
-15. Movie News and Blog — `news.html`
-16. Suggest a Movie — `suggest.html`
-17. FAQ and Help — `faq.html`
+- Browse movie listings and view movie details.
+- Explore movies by genre, recommendations, ratings, and release information.
+- Search movies by title or keyword.
+- Add and remove movies from a personal watchlist.
+- View supporting pages for reviews, comparisons, people, movie news, suggestions, and FAQs.
+- Movie poster images are stored locally in the `images/` folder.
+- The shared stylesheet is stored in `css/style.css`.
 
- Project constraints followed
-- Only HTML, CSS and plain JavaScript; no frameworks or libraries.
-- Shared stylesheet: `style.css`.
-- JavaScript behaviour is limited to Search and Watchlist.
-- `movies.js` is the shared data file loaded only by those two pages.
-- Watchlist uses browser `localStorage`.
+## Technologies
 
- Important notes
-- Forms are front-end demonstrations only; there is no server, database, account system or form submission backend.
-- The Movie Details page is a sample layout. You can duplicate it and edit the content for individual films if your instructor expects separate detail pages.
-- Movie posters are styled text panels rather than external images, keeping the project self-contained and easy to run offline.
+- HTML5 for page structure and content.
+- CSS3 for layout, styling, and responsive design.
+- Plain JavaScript for the search and watchlist features.
+- Browser `localStorage` for saving the watchlist on the user's device.
+
+## How to run
+
+1. Download or clone this repository.
+2. Keep the `images`, `css`, and `js` folders in their existing locations alongside the HTML files.
+3. Open `index.html` in a modern web browser.
+
+No backend server or framework is required for the basic website.
+
+## Project structure
+
+```text
+cinematch/
+├── index.html
+├── about.html
+├── browse.html
+├── details.html
+├── genres.html
+├── search.html
+├── recommendations.html
+├── watchlist.html
+├── reviews.html
+├── login.html
+├── new-releases.html
+├── compare.html
+├── people.html
+├── news.html
+├── suggest.html
+├── faq.html
+├── top-rated.html
+├── images/          # Local movie poster images
+├── css/
+│   └── style.css
+└── js/
+    ├── movies.js
+    ├── search.js
+    └── watchlist.js
+```
+
+## Group project
+
+Created as an ICT group project by Ibrahim, Anvisha, Saad, and Naveen.

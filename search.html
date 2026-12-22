@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search CineMatch movies by title or keyword.">
+    <title>Search | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html" aria-current="true">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html" aria-current="page">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>Search Movies</h1>
+          <p>Type a title or keyword and the results update as you type. Add anything you like to your watchlist.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <form class="search-box" action="search.html" method="get" role="search" id="searchForm">
+            <label for="searchInput" class="sr-only">Search by title or keyword</label>
+            <input type="search" id="searchInput" name="q" placeholder="Try a title, actor, director or keyword" autocomplete="off">
+            <button type="submit" class="btn btn-gold">Search</button>
+          </form>
+          <p class="status-message" id="statusMessage" role="status" aria-live="polite"></p>
+          <p class="result-count" id="resultCount"></p>
+          <ul class="results-list" id="resultsList"></ul>
+          <div class="empty-state" id="noResults" hidden>
+            <h2>No movies found</h2>
+            <p>Try a different title, an actor's name, a director or a word such as space, magic or heist.</p>
+          </div>
+          <noscript>
+            <p class="empty-state">JavaScript is needed for live search. You can still browse every movie from the Browse page.</p>
+          </noscript>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+    <script src="js/movies.js"></script>
+    <script src="js/search.js"></script>
+  </body>
+</html>

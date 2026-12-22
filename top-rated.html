@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The ten highest-rated movies on CineMatch.">
+    <title>Top Rated | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html" aria-current="true">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html" aria-current="page">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>Top Rated</h1>
+          <p>The ten highest-rated movies on CineMatch. Choose a title in the list to see its story.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="playlist">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-1" checked>
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-2">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-3">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-4">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-5">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-6">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-7">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-8">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-9">
+            <input type="radio" class="playlist-radio" name="toprated" id="toprated-10">
+            <ol class="playlist-list">
+              <li class="playlist-item">
+                <label for="toprated-1">
+                  <span class="playlist-rank">1</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/the-shawshank-redemption.jpg" alt="Poster of The Shawshank Redemption" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>The Shawshank Redemption</strong>
+                    <small>★ 9.3 · 1994 · Drama, Crime</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-2">
+                  <span class="playlist-rank">2</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/the-godfather.jpg" alt="Poster of The Godfather" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>The Godfather</strong>
+                    <small>★ 9.2 · 1972 · Crime, Drama</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-3">
+                  <span class="playlist-rank">3</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/the-dark-knight.jpg" alt="Poster of The Dark Knight" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>The Dark Knight</strong>
+                    <small>★ 9.0 · 2008 · Action, Crime</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-4">
+                  <span class="playlist-rank">4</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/the-return-of-the-king.jpg" alt="Poster of The Lord of the Rings: The Return of the King" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>The Lord of the Rings: The Return of the King</strong>
+                    <small>★ 9.0 · 2003 · Fantasy, Action</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-5">
+                  <span class="playlist-rank">5</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/fight-club.jpg" alt="Poster of Fight Club" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Fight Club</strong>
+                    <small>★ 8.8 · 1999 · Drama, Thriller</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-6">
+                  <span class="playlist-rank">6</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/inception.jpg" alt="Poster of Inception" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Inception</strong>
+                    <small>★ 8.8 · 2010 · Sci-Fi, Action</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-7">
+                  <span class="playlist-rank">7</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/the-matrix.jpg" alt="Poster of The Matrix" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>The Matrix</strong>
+                    <small>★ 8.7 · 1999 · Sci-Fi, Action</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-8">
+                  <span class="playlist-rank">8</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/interstellar.jpg" alt="Poster of Interstellar" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Interstellar</strong>
+                    <small>★ 8.7 · 2014 · Sci-Fi, Drama</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-9">
+                  <span class="playlist-rank">9</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/spirited-away.jpg" alt="Poster of Spirited Away" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Spirited Away</strong>
+                    <small>★ 8.6 · 2001 · Animation, Fantasy</small>
+                  </span>
+                </label>
+              </li>
+              <li class="playlist-item">
+                <label for="toprated-10">
+                  <span class="playlist-rank">10</span>
+                  <span class="playlist-thumb">
+                    <div class="poster">
+                      <img src="images/whiplash.jpg" alt="Poster of Whiplash" width="440" height="660" loading="lazy">
+                    </div>
+                  </span>
+                  <span class="playlist-info">
+                    <strong>Whiplash</strong>
+                    <small>★ 8.5 · 2014 · Drama</small>
+                  </span>
+                </label>
+              </li>
+            </ol>
+            <div class="playlist-panels">
+              <article class="playlist-panel backdrop bd-the-shawshank-redemption">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #1</p>
+                  <h3>The Shawshank Redemption</h3>
+                  <p class="meta">1994 · Drama, Crime · Directed by Frank Darabont</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>9.3 / 10</span>
+                  </p>
+                  <p>A quiet banker is sent to prison for a crime he says he did not commit. Inside Shawshank, he builds a lasting friendship and never stops planning his way out.</p>
+                  <a class="btn" href="details.html#the-shawshank-redemption">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-the-godfather">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #2</p>
+                  <h3>The Godfather</h3>
+                  <p class="meta">1972 · Crime, Drama · Directed by Francis Ford Coppola</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>9.2 / 10</span>
+                  </p>
+                  <p>The aging head of a New York crime family hands control to his reluctant youngest son, who is slowly pulled into the world he promised himself to avoid.</p>
+                  <a class="btn" href="details.html#the-godfather">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-the-dark-knight">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #3</p>
+                  <h3>The Dark Knight</h3>
+                  <p class="meta">2008 · Action, Crime, Thriller · Directed by Christopher Nolan</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>9.0 / 10</span>
+                  </p>
+                  <p>Batman faces the Joker, a criminal who loves chaos and pushes both Gotham and its hero to the edge of everything they believe in.</p>
+                  <a class="btn" href="details.html#the-dark-knight">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-the-return-of-the-king">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #4</p>
+                  <h3>The Lord of the Rings: The Return of the King</h3>
+                  <p class="meta">2003 · Fantasy, Action · Directed by Peter Jackson</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>9.0 / 10</span>
+                  </p>
+                  <p>While the armies of Gondor face Mordor at the gates, Frodo and Sam climb toward Mount Doom to destroy the Ring once and for all.</p>
+                  <a class="btn" href="details.html#the-return-of-the-king">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-fight-club">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #5</p>
+                  <h3>Fight Club</h3>
+                  <p class="meta">1999 · Drama, Thriller · Directed by David Fincher</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.8 / 10</span>
+                  </p>
+                  <p>A tired office worker meets a charming soap salesman, and together they start an underground club that grows far beyond a few fistfights.</p>
+                  <a class="btn" href="details.html#fight-club">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-inception">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #6</p>
+                  <h3>Inception</h3>
+                  <p class="meta">2010 · Sci-Fi, Action, Thriller · Directed by Christopher Nolan</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.8 / 10</span>
+                  </p>
+                  <p>A skilled thief who steals secrets from inside dreams is offered one last job: plant an idea in a target&#x27;s mind instead of taking one.</p>
+                  <a class="btn" href="details.html#inception">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-the-matrix">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #7</p>
+                  <h3>The Matrix</h3>
+                  <p class="meta">1999 · Sci-Fi, Action · Directed by The Wachowskis</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.7 / 10</span>
+                  </p>
+                  <p>A computer hacker learns that everyday life is a simulation built by machines, and joins a small group of rebels fighting to free humanity.</p>
+                  <a class="btn" href="details.html#the-matrix">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-interstellar">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #8</p>
+                  <h3>Interstellar</h3>
+                  <p class="meta">2014 · Sci-Fi, Drama · Directed by Christopher Nolan</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.7 / 10</span>
+                  </p>
+                  <p>With Earth running out of food, a former pilot leads a crew through a wormhole in search of a new home, leaving his young daughter behind.</p>
+                  <a class="btn" href="details.html#interstellar">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-spirited-away">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #9</p>
+                  <h3>Spirited Away</h3>
+                  <p class="meta">2001 · Animation, Fantasy · Directed by Hayao Miyazaki</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.6 / 10</span>
+                  </p>
+                  <p>A ten-year-old girl wanders into a world of spirits, where she must work in a bathhouse to save her parents and find her way home.</p>
+                  <a class="btn" href="details.html#spirited-away">View Details</a>
+                </div>
+              </article>
+              <article class="playlist-panel backdrop bd-whiplash">
+                <div class="panel-text">
+                  <p class="eyebrow">Rank #10</p>
+                  <h3>Whiplash</h3>
+                  <p class="meta">2014 · Drama · Directed by Damien Chazelle</p>
+                  <p class="panel-score">
+                    <span class="star">★</span>
+                    <span>8.5 / 10</span>
+                  </p>
+                  <p>A young jazz drummer enrolls at a top music school and meets a teacher whose extreme methods push him toward greatness, or breaking point.</p>
+                  <a class="btn" href="details.html#whiplash">View Details</a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Compare popular movies side by side in one table.">
+    <title>Compare Movies | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html" aria-current="true">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html" aria-current="page">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>Compare Movies</h1>
+          <p>Five popular movies side by side. Scroll sideways on a small screen.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="table-wrap">
+            <table class="compare-table">
+              <caption class="sr-only">Comparison of five popular movies</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Feature</th>
+                  <th scope="col">
+                    <a href="details.html#inception">Inception</a>
+                  </th>
+                  <th scope="col">
+                    <a href="details.html#interstellar">Interstellar</a>
+                  </th>
+                  <th scope="col">
+                    <a href="details.html#the-dark-knight">The Dark Knight</a>
+                  </th>
+                  <th scope="col">
+                    <a href="details.html#oppenheimer">Oppenheimer</a>
+                  </th>
+                  <th scope="col">
+                    <a href="details.html#the-matrix">The Matrix</a>
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Poster</th>
+                  <td>
+                    <div class="poster">
+                      <img src="images/inception.jpg" alt="Poster of Inception" width="440" height="660" loading="lazy">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="poster">
+                      <img src="images/interstellar.jpg" alt="Poster of Interstellar" width="440" height="660" loading="lazy">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="poster">
+                      <img src="images/the-dark-knight.jpg" alt="Poster of The Dark Knight" width="440" height="660" loading="lazy">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="poster">
+                      <img src="images/oppenheimer.jpg" alt="Poster of Oppenheimer" width="440" height="660" loading="lazy">
+                    </div>
+                  </td>
+                  <td>
+                    <div class="poster">
+                      <img src="images/the-matrix.jpg" alt="Poster of The Matrix" width="440" height="660" loading="lazy">
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Year</th>
+                  <td>2010</td>
+                  <td>2014</td>
+                  <td>2008</td>
+                  <td>2023</td>
+                  <td>1999</td>
+                </tr>
+                <tr>
+                  <th scope="row">Director</th>
+                  <td>Christopher Nolan</td>
+                  <td>Christopher Nolan</td>
+                  <td>Christopher Nolan</td>
+                  <td>Christopher Nolan</td>
+                  <td>The Wachowskis</td>
+                </tr>
+                <tr>
+                  <th scope="row">Genre</th>
+                  <td>Sci-Fi, Action, Thriller</td>
+                  <td>Sci-Fi, Drama</td>
+                  <td>Action, Crime, Thriller</td>
+                  <td>Drama, Thriller</td>
+                  <td>Sci-Fi, Action</td>
+                </tr>
+                <tr>
+                  <th scope="row">Runtime</th>
+                  <td>148 min</td>
+                  <td>169 min</td>
+                  <td>152 min</td>
+                  <td>180 min</td>
+                  <td>136 min</td>
+                </tr>
+                <tr>
+                  <th scope="row">Rating</th>
+                  <td>★ 8.8</td>
+                  <td>★ 8.7</td>
+                  <td>★ 9.0</td>
+                  <td>★ 8.3</td>
+                  <td>★ 8.7</td>
+                </tr>
+                <tr>
+                  <th scope="row">Main cast</th>
+                  <td>Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page</td>
+                  <td>Matthew McConaughey, Anne Hathaway, Jessica Chastain</td>
+                  <td>Christian Bale, Heath Ledger, Aaron Eckhart</td>
+                  <td>Cillian Murphy, Emily Blunt, Robert Downey Jr.</td>
+                  <td>Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss</td>
+                </tr>
+                <tr>
+                  <th scope="row">Oscar wins</th>
+                  <td>4 Academy Awards</td>
+                  <td>1 Academy Award</td>
+                  <td>2 Academy Awards</td>
+                  <td>7 Academy Awards</td>
+                  <td>4 Academy Awards</td>
+                </tr>
+                <tr>
+                  <th scope="row">Best for</th>
+                  <td>Heist fans who like puzzles</td>
+                  <td>Space lovers who enjoy an emotional story</td>
+                  <td>Superhero fans who want crime drama</td>
+                  <td>History and biography fans</td>
+                  <td>Action fans who love big ideas</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="form-note">Ratings are approximate scores out of 10 used for this project.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+  </body>
+</html>

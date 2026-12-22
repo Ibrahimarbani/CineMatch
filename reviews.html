@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A rating and review form for movies you have watched.">
+    <title>Ratings and Reviews | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html" aria-current="true">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html" aria-current="page">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>Ratings and Reviews</h1>
+          <p>Rate a movie you have watched and tell others what you thought.</p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="two-column">
+            <form class="form-card" action="reviews.html" method="get">
+              <h2>Write a Review</h2>
+              <div class="form-row">
+                <label for="movie" class="form-label">Movie</label>
+                <select id="movie" name="movie" required>
+                  <option value="">Choose one</option>
+                  <option value="The Shawshank Redemption">The Shawshank Redemption</option>
+                  <option value="The Godfather">The Godfather</option>
+                  <option value="The Dark Knight">The Dark Knight</option>
+                  <option value="The Lord of the Rings: The Return of the King">The Lord of the Rings: The Return of the King</option>
+                  <option value="Fight Club">Fight Club</option>
+                  <option value="Inception">Inception</option>
+                  <option value="The Matrix">The Matrix</option>
+                  <option value="Interstellar">Interstellar</option>
+                  <option value="Whiplash">Whiplash</option>
+                  <option value="Oppenheimer">Oppenheimer</option>
+                  <option value="Harry Potter and the Philosopher&#x27;s Stone">Harry Potter and the Philosopher&#x27;s Stone</option>
+                  <option value="Thunderbolts*">Thunderbolts*</option>
+                  <option value="Street Fighter">Street Fighter</option>
+                  <option value="The Odyssey">The Odyssey</option>
+                  <option value="Spider-Man: Brand New Day">Spider-Man: Brand New Day</option>
+                  <option value="Avengers: Doomsday">Avengers: Doomsday</option>
+                  <option value="The Grand Budapest Hotel">The Grand Budapest Hotel</option>
+                  <option value="Get Out">Get Out</option>
+                  <option value="Titanic">Titanic</option>
+                  <option value="Spirited Away">Spirited Away</option>
+                </select>
+              </div>
+              <fieldset class="form-row fieldset">
+                <legend class="form-label">Your rating</legend>
+                <div class="star-rating">
+                  <input type="radio" id="star5" name="rating" value="5" required>
+                  <label for="star5" title="5 out of 5">
+                    <span class="sr-only">5 out of 5 stars</span>
+                    ★
+                  </label>
+                  <input type="radio" id="star4" name="rating" value="4" required>
+                  <label for="star4" title="4 out of 5">
+                    <span class="sr-only">4 out of 5 stars</span>
+                    ★
+                  </label>
+                  <input type="radio" id="star3" name="rating" value="3" required>
+                  <label for="star3" title="3 out of 5">
+                    <span class="sr-only">3 out of 5 stars</span>
+                    ★
+                  </label>
+                  <input type="radio" id="star2" name="rating" value="2" required>
+                  <label for="star2" title="2 out of 5">
+                    <span class="sr-only">2 out of 5 stars</span>
+                    ★
+                  </label>
+                  <input type="radio" id="star1" name="rating" value="1" required>
+                  <label for="star1" title="1 out of 5">
+                    <span class="sr-only">1 out of 5 stars</span>
+                    ★
+                  </label>
+                </div>
+              </fieldset>
+              <div class="form-row">
+                <label for="review-title" class="form-label">Review title</label>
+                <input type="text" id="review-title" name="review-title" required placeholder="Sum it up in a few words">
+              </div>
+              <div class="form-row">
+                <label for="review-text" class="form-label">Your review</label>
+                <textarea id="review-text" name="review-text" rows="6" required placeholder="What did you like or dislike?"></textarea>
+              </div>
+              <div class="form-grid">
+                <div class="form-row">
+                  <label for="reviewer-name" class="form-label">Your name</label>
+                  <input type="text" id="reviewer-name" name="reviewer-name" required autocomplete="name">
+                </div>
+                <div class="form-row">
+                  <label for="reviewer-email" class="form-label">Your email</label>
+                  <input type="email" id="reviewer-email" name="reviewer-email" required autocomplete="email">
+                </div>
+              </div>
+              <div class="form-check">
+                <input type="checkbox" id="spoilers" name="spoilers">
+                <label for="spoilers">My review contains spoilers</label>
+              </div>
+              <div class="form-check">
+                <input type="checkbox" id="recommend" name="recommend">
+                <label for="recommend">I would recommend this movie</label>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-gold">Submit Review</button>
+                <button type="reset" class="btn">Clear</button>
+              </div>
+              <p class="form-note">This page is a form layout only. Reviews are not saved or sent anywhere.</p>
+            </form>
+            <div class="side-stack">
+              <aside class="side-card">
+                <h2>Rating Guide</h2>
+                <ul class="guide-list">
+                  <li>
+                    <strong>5 stars</strong>
+                     A favourite you would watch again.
+                  </li>
+                  <li>
+                    <strong>4 stars</strong>
+                     Great, with small flaws.
+                  </li>
+                  <li>
+                    <strong>3 stars</strong>
+                     Good, but not special.
+                  </li>
+                  <li>
+                    <strong>2 stars</strong>
+                     Some good moments, many problems.
+                  </li>
+                  <li>
+                    <strong>1 star</strong>
+                     Not for you.
+                  </li>
+                </ul>
+              </aside>
+              <aside class="side-card">
+                <h2>Sample Reviews</h2>
+                <p class="muted">Example text written for this project demo, not from real users.</p>
+                <blockquote>
+                  <p>Great pacing and a score that stays in your head for days.</p>
+                  <footer>Sample review · Inception · ★★★★★</footer>
+                </blockquote>
+                <blockquote>
+                  <p>Quiet, hopeful and worth every minute of its length.</p>
+                  <footer>Sample review · The Shawshank Redemption · ★★★★★</footer>
+                </blockquote>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+  </body>
+</html>

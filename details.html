@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Story, genre, year, rating, cast and director for every movie.">
+    <title>Movie Details | CineMatch</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">
+          Cine
+          <span>Match</span>
+        </a>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-button">
+          <span class="sr-only">Open or close the menu</span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </label>
+        <form class="header-search" action="search.html" method="get" role="search">
+          <label for="header-q" class="sr-only">Search movies</label>
+          <input type="search" id="header-q" name="q" placeholder="Search movies" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <nav class="main-nav" aria-label="Main menu">
+          <ul class="nav-list">
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li class="has-sub">
+              <a href="browse.html" aria-current="true">Movies</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="browse.html">Browse Movies</a>
+                </li>
+                <li>
+                  <a href="details.html" aria-current="page">Movie Details</a>
+                </li>
+                <li>
+                  <a href="genres.html">Genres</a>
+                </li>
+                <li>
+                  <a href="top-rated.html">Top Rated</a>
+                </li>
+                <li>
+                  <a href="new-releases.html">New Releases</a>
+                </li>
+                <li>
+                  <a href="compare.html">Compare Movies</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="search.html">Discover</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="search.html">Search</a>
+                </li>
+                <li>
+                  <a href="recommendations.html">Recommendations</a>
+                </li>
+                <li>
+                  <a href="people.html">Actors and Directors</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="watchlist.html">Watchlist</a>
+            </li>
+            <li class="has-sub">
+              <a href="reviews.html">Community</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="reviews.html">Ratings and Reviews</a>
+                </li>
+                <li>
+                  <a href="news.html">Movie News and Blog</a>
+                </li>
+                <li>
+                  <a href="suggest.html">Suggest a Movie</a>
+                </li>
+              </ul>
+            </li>
+            <li class="has-sub">
+              <a href="about.html">Help</a>
+              <ul class="sub-menu">
+                <li>
+                  <a href="about.html">About and Contact</a>
+                </li>
+                <li>
+                  <a href="faq.html">FAQ and Help</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="login.html">Login</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <h1>Movie Details</h1>
+          <p>Story, genre, year, rating, cast and director for the movie you selected.</p>
+        </div>
+      </section>
+      <section class="section section-alt picker">
+        <div class="container">
+          <h2 class="section-title small-title">Choose a Movie</h2>
+          <ul class="chip-list">
+            <li>
+              <a class="chip" href="#the-shawshank-redemption">The Shawshank Redemption</a>
+            </li>
+            <li>
+              <a class="chip" href="#the-godfather">The Godfather</a>
+            </li>
+            <li>
+              <a class="chip" href="#the-dark-knight">The Dark Knight</a>
+            </li>
+            <li>
+              <a class="chip" href="#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+            </li>
+            <li>
+              <a class="chip" href="#fight-club">Fight Club</a>
+            </li>
+            <li>
+              <a class="chip" href="#inception">Inception</a>
+            </li>
+            <li>
+              <a class="chip" href="#the-matrix">The Matrix</a>
+            </li>
+            <li>
+              <a class="chip" href="#interstellar">Interstellar</a>
+            </li>
+            <li>
+              <a class="chip" href="#whiplash">Whiplash</a>
+            </li>
+            <li>
+              <a class="chip" href="#oppenheimer">Oppenheimer</a>
+            </li>
+            <li>
+              <a class="chip" href="#harry-potter-and-the-philosophers-stone">Harry Potter and the Philosopher&#x27;s Stone</a>
+            </li>
+            <li>
+              <a class="chip" href="#thunderbolts">Thunderbolts*</a>
+            </li>
+            <li>
+              <a class="chip" href="#street-fighter">Street Fighter</a>
+            </li>
+            <li>
+              <a class="chip" href="#the-odyssey">The Odyssey</a>
+            </li>
+            <li>
+              <a class="chip" href="#spider-man-brand-new-day">Spider-Man: Brand New Day</a>
+            </li>
+            <li>
+              <a class="chip" href="#avengers-doomsday">Avengers: Doomsday</a>
+            </li>
+            <li>
+              <a class="chip" href="#the-grand-budapest-hotel">The Grand Budapest Hotel</a>
+            </li>
+            <li>
+              <a class="chip" href="#get-out">Get Out</a>
+            </li>
+            <li>
+              <a class="chip" href="#titanic">Titanic</a>
+            </li>
+            <li>
+              <a class="chip" href="#spirited-away">Spirited Away</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="detail-list">
+            <article class="detail-panel" id="the-shawshank-redemption">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-shawshank-redemption.jpg" alt="Poster of The Shawshank Redemption" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Shawshank Redemption</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>9.3</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Drama</li>
+                  <li class="tag">Crime</li>
+                </ul>
+                <p class="detail-story">A quiet banker is sent to prison for a crime he says he did not commit. Inside Shawshank, he builds a lasting friendship and never stops planning his way out.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Frank Darabont</dd>
+                  <dt>Cast</dt>
+                  <dd>Tim Robbins, Morgan Freeman, Bob Gunton</dd>
+                  <dt>Genre</dt>
+                  <dd>Drama, Crime</dd>
+                  <dt>Year</dt>
+                  <dd>1994</dd>
+                  <dt>Runtime</dt>
+                  <dd>142 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Shawshank%20Redemption">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-godfather">The Godfather</a>
+                    </li>
+                    <li>
+                      <a href="details.html#fight-club">Fight Club</a>
+                    </li>
+                    <li>
+                      <a href="details.html#interstellar">Interstellar</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="the-godfather">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-godfather.jpg" alt="Poster of The Godfather" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Godfather</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>9.2</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Crime</li>
+                  <li class="tag">Drama</li>
+                </ul>
+                <p class="detail-story">The aging head of a New York crime family hands control to his reluctant youngest son, who is slowly pulled into the world he promised himself to avoid.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Francis Ford Coppola</dd>
+                  <dt>Cast</dt>
+                  <dd>Marlon Brando, Al Pacino, James Caan</dd>
+                  <dt>Genre</dt>
+                  <dd>Crime, Drama</dd>
+                  <dt>Year</dt>
+                  <dd>1972</dd>
+                  <dt>Runtime</dt>
+                  <dd>175 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Godfather">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-shawshank-redemption">The Shawshank Redemption</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-dark-knight">The Dark Knight</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-grand-budapest-hotel">The Grand Budapest Hotel</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="the-dark-knight">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-dark-knight.jpg" alt="Poster of The Dark Knight" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Dark Knight</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>9.0</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Action</li>
+                  <li class="tag">Crime</li>
+                  <li class="tag">Thriller</li>
+                </ul>
+                <p class="detail-story">Batman faces the Joker, a criminal who loves chaos and pushes both Gotham and its hero to the edge of everything they believe in.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Christopher Nolan</dd>
+                  <dt>Cast</dt>
+                  <dd>Christian Bale, Heath Ledger, Aaron Eckhart</dd>
+                  <dt>Genre</dt>
+                  <dd>Action, Crime, Thriller</dd>
+                  <dt>Year</dt>
+                  <dd>2008</dd>
+                  <dt>Runtime</dt>
+                  <dd>152 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Dark%20Knight">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-matrix">The Matrix</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="the-return-of-the-king">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-return-of-the-king.jpg" alt="Poster of The Lord of the Rings: The Return of the King" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Lord of the Rings: The Return of the King</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>9.0</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Fantasy</li>
+                  <li class="tag">Action</li>
+                </ul>
+                <p class="detail-story">While the armies of Gondor face Mordor at the gates, Frodo and Sam climb toward Mount Doom to destroy the Ring once and for all.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Peter Jackson</dd>
+                  <dt>Cast</dt>
+                  <dd>Elijah Wood, Viggo Mortensen, Ian McKellen</dd>
+                  <dt>Genre</dt>
+                  <dd>Fantasy, Action</dd>
+                  <dt>Year</dt>
+                  <dd>2003</dd>
+                  <dt>Runtime</dt>
+                  <dd>201 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Lord%20of%20the%20Rings:%20The%20Return%20of%20the%20King">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#harry-potter-and-the-philosophers-stone">Harry Potter and the Philosopher&#x27;s Stone</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-odyssey">The Odyssey</a>
+                    </li>
+                    <li>
+                      <a href="details.html#spirited-away">Spirited Away</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="fight-club">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/fight-club.jpg" alt="Poster of Fight Club" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Fight Club</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.8</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Drama</li>
+                  <li class="tag">Thriller</li>
+                </ul>
+                <p class="detail-story">A tired office worker meets a charming soap salesman, and together they start an underground club that grows far beyond a few fistfights.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>David Fincher</dd>
+                  <dt>Cast</dt>
+                  <dd>Brad Pitt, Edward Norton, Helena Bonham Carter</dd>
+                  <dt>Genre</dt>
+                  <dd>Drama, Thriller</dd>
+                  <dt>Year</dt>
+                  <dd>1999</dd>
+                  <dt>Runtime</dt>
+                  <dd>139 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Fight%20Club">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-shawshank-redemption">The Shawshank Redemption</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-godfather">The Godfather</a>
+                    </li>
+                    <li>
+                      <a href="details.html#interstellar">Interstellar</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="inception">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/inception.jpg" alt="Poster of Inception" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Inception</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.8</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Sci-Fi</li>
+                  <li class="tag">Action</li>
+                  <li class="tag">Thriller</li>
+                </ul>
+                <p class="detail-story">A skilled thief who steals secrets from inside dreams is offered one last job: plant an idea in a target&#x27;s mind instead of taking one.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Christopher Nolan</dd>
+                  <dt>Cast</dt>
+                  <dd>Leonardo DiCaprio, Joseph Gordon-Levitt, Elliot Page</dd>
+                  <dt>Genre</dt>
+                  <dd>Sci-Fi, Action, Thriller</dd>
+                  <dt>Year</dt>
+                  <dd>2010</dd>
+                  <dt>Runtime</dt>
+                  <dd>148 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Inception">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-matrix">The Matrix</a>
+                    </li>
+                    <li>
+                      <a href="details.html#interstellar">Interstellar</a>
+                    </li>
+                    <li>
+                      <a href="details.html#spider-man-brand-new-day">Spider-Man: Brand New Day</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="the-matrix">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-matrix.jpg" alt="Poster of The Matrix" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Matrix</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.7</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Sci-Fi</li>
+                  <li class="tag">Action</li>
+                </ul>
+                <p class="detail-story">A computer hacker learns that everyday life is a simulation built by machines, and joins a small group of rebels fighting to free humanity.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>The Wachowskis</dd>
+                  <dt>Cast</dt>
+                  <dd>Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss</dd>
+                  <dt>Genre</dt>
+                  <dd>Sci-Fi, Action</dd>
+                  <dt>Year</dt>
+                  <dd>1999</dd>
+                  <dt>Runtime</dt>
+                  <dd>136 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Matrix">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                    <li>
+                      <a href="details.html#interstellar">Interstellar</a>
+                    </li>
+                    <li>
+                      <a href="details.html#spider-man-brand-new-day">Spider-Man: Brand New Day</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="interstellar">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/interstellar.jpg" alt="Poster of Interstellar" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Interstellar</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.7</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Sci-Fi</li>
+                  <li class="tag">Drama</li>
+                </ul>
+                <p class="detail-story">With Earth running out of food, a former pilot leads a crew through a wormhole in search of a new home, leaving his young daughter behind.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Christopher Nolan</dd>
+                  <dt>Cast</dt>
+                  <dd>Matthew McConaughey, Anne Hathaway, Jessica Chastain</dd>
+                  <dt>Genre</dt>
+                  <dd>Sci-Fi, Drama</dd>
+                  <dt>Year</dt>
+                  <dd>2014</dd>
+                  <dt>Runtime</dt>
+                  <dd>169 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Interstellar">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-matrix">The Matrix</a>
+                    </li>
+                    <li>
+                      <a href="details.html#spider-man-brand-new-day">Spider-Man: Brand New Day</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="whiplash">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/whiplash.jpg" alt="Poster of Whiplash" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Whiplash</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.5</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Drama</li>
+                </ul>
+                <p class="detail-story">A young jazz drummer enrolls at a top music school and meets a teacher whose extreme methods push him toward greatness, or breaking point.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Damien Chazelle</dd>
+                  <dt>Cast</dt>
+                  <dd>Miles Teller, J.K. Simmons, Paul Reiser</dd>
+                  <dt>Genre</dt>
+                  <dd>Drama</dd>
+                  <dt>Year</dt>
+                  <dd>2014</dd>
+                  <dt>Runtime</dt>
+                  <dd>107 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Whiplash">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-shawshank-redemption">The Shawshank Redemption</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-godfather">The Godfather</a>
+                    </li>
+                    <li>
+                      <a href="details.html#fight-club">Fight Club</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="oppenheimer">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/oppenheimer.jpg" alt="Poster of Oppenheimer" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Oppenheimer</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.3</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Drama</li>
+                  <li class="tag">Thriller</li>
+                </ul>
+                <p class="detail-story">The story of J. Robert Oppenheimer, the physicist who led the wartime project to build the atomic bomb and then had to live with what it meant.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Christopher Nolan</dd>
+                  <dt>Cast</dt>
+                  <dd>Cillian Murphy, Emily Blunt, Robert Downey Jr.</dd>
+                  <dt>Genre</dt>
+                  <dd>Drama, Thriller</dd>
+                  <dt>Year</dt>
+                  <dd>2023</dd>
+                  <dt>Runtime</dt>
+                  <dd>180 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Oppenheimer">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-shawshank-redemption">The Shawshank Redemption</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-godfather">The Godfather</a>
+                    </li>
+                    <li>
+                      <a href="details.html#fight-club">Fight Club</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="harry-potter-and-the-philosophers-stone">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/harry-potter-and-the-philosophers-stone.jpg" alt="Poster of Harry Potter and the Philosopher&#x27;s Stone" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Harry Potter and the Philosopher&#x27;s Stone</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>7.6</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Fantasy</li>
+                  <li class="tag">Family</li>
+                </ul>
+                <p class="detail-story">An orphan boy learns on his eleventh birthday that he is a wizard, and starts a new life at Hogwarts, where friendship and danger are waiting.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Chris Columbus</dd>
+                  <dt>Cast</dt>
+                  <dd>Daniel Radcliffe, Emma Watson, Rupert Grint</dd>
+                  <dt>Genre</dt>
+                  <dd>Fantasy, Family</dd>
+                  <dt>Year</dt>
+                  <dd>2001</dd>
+                  <dt>Runtime</dt>
+                  <dd>152 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Harry%20Potter%20and%20the%20Philosopher&#x27;s%20Stone">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-odyssey">The Odyssey</a>
+                    </li>
+                    <li>
+                      <a href="details.html#spirited-away">Spirited Away</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="thunderbolts">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/thunderbolts.jpg" alt="Poster of Thunderbolts*" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Thunderbolts*</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>7.5</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Action</li>
+                </ul>
+                <p class="detail-story">A group of misfit antiheroes is locked in a vault and forced to work together on a mission that may be a trap meant for all of them.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Jake Schreier</dd>
+                  <dt>Cast</dt>
+                  <dd>Florence Pugh, Sebastian Stan, David Harbour</dd>
+                  <dt>Genre</dt>
+                  <dd>Action</dd>
+                  <dt>Year</dt>
+                  <dd>2025</dd>
+                  <dt>Runtime</dt>
+                  <dd>127 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Thunderbolts*">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-dark-knight">The Dark Knight</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="street-fighter">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/street-fighter.jpg" alt="Poster of Street Fighter" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Street Fighter</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>New</span>
+                  <small>not rated yet</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Action</li>
+                </ul>
+                <p class="detail-story">The world&#x27;s greatest fighters are drawn into a global tournament where rivalry, honour and rage collide, based on the classic fighting game.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Kitao Sakurai</dd>
+                  <dt>Cast</dt>
+                  <dd>Andrew Koji, Noah Centineo, Jason Momoa, David Dastmalchian</dd>
+                  <dt>Genre</dt>
+                  <dd>Action</dd>
+                  <dt>Year</dt>
+                  <dd>2026</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Street%20Fighter">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-dark-knight">The Dark Knight</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="the-odyssey">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-odyssey.jpg" alt="Poster of The Odyssey" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Odyssey</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>New</span>
+                  <small>not rated yet</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Fantasy</li>
+                  <li class="tag">Action</li>
+                </ul>
+                <p class="detail-story">Christopher Nolan adapts Homer&#x27;s ancient poem, following Odysseus on his long and dangerous voyage home after the Trojan War.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Christopher Nolan</dd>
+                  <dt>Cast</dt>
+                  <dd>Matt Damon, Tom Holland, Anne Hathaway, Zendaya</dd>
+                  <dt>Genre</dt>
+                  <dd>Fantasy, Action</dd>
+                  <dt>Year</dt>
+                  <dd>2026</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Odyssey">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#harry-potter-and-the-philosophers-stone">Harry Potter and the Philosopher&#x27;s Stone</a>
+                    </li>
+                    <li>
+                      <a href="details.html#spirited-away">Spirited Away</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="spider-man-brand-new-day">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/spider-man-brand-new-day.jpg" alt="Poster of Spider-Man: Brand New Day" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Spider-Man: Brand New Day</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>New</span>
+                  <small>not rated yet</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Action</li>
+                  <li class="tag">Sci-Fi</li>
+                </ul>
+                <p class="detail-story">Peter Parker returns to the streets of New York for a fresh start, protecting the city while rebuilding a life that few people remember.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Destin Daniel Cretton</dd>
+                  <dt>Cast</dt>
+                  <dd>Tom Holland, Zendaya, Jon Bernthal, Sadie Sink</dd>
+                  <dt>Genre</dt>
+                  <dd>Action, Sci-Fi</dd>
+                  <dt>Year</dt>
+                  <dd>2026</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Spider-Man:%20Brand%20New%20Day">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-dark-knight">The Dark Knight</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="avengers-doomsday">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/avengers-doomsday.jpg" alt="Poster of Avengers: Doomsday" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Avengers: Doomsday</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>New</span>
+                  <small>not rated yet</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Action</li>
+                  <li class="tag">Sci-Fi</li>
+                </ul>
+                <p class="detail-story">Earth&#x27;s mightiest heroes unite against Victor von Doom, a ruler whose power threatens every world.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Anthony and Joe Russo</dd>
+                  <dt>Cast</dt>
+                  <dd>Robert Downey Jr., Chris Hemsworth, Anthony Mackie, Sebastian Stan</dd>
+                  <dt>Genre</dt>
+                  <dd>Action, Sci-Fi</dd>
+                  <dt>Year</dt>
+                  <dd>2026</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Avengers:%20Doomsday">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+                <div class="detail-more">
+                  <h3>More like this</h3>
+                  <ul class="link-list">
+                    <li>
+                      <a href="details.html#the-dark-knight">The Dark Knight</a>
+                    </li>
+                    <li>
+                      <a href="details.html#the-return-of-the-king">The Lord of the Rings: The Return of the King</a>
+                    </li>
+                    <li>
+                      <a href="details.html#inception">Inception</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="the-grand-budapest-hotel">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/the-grand-budapest-hotel.jpg" alt="Poster of The Grand Budapest Hotel" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>The Grand Budapest Hotel</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.1</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Comedy</li>
+                  <li class="tag">Crime</li>
+                </ul>
+                <p class="detail-story">A legendary hotel concierge and his young lobby boy get tangled in the theft of a priceless painting and a family fight over a fortune.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Wes Anderson</dd>
+                  <dt>Cast</dt>
+                  <dd>Ralph Fiennes, Tony Revolori, F. Murray Abraham</dd>
+                  <dt>Genre</dt>
+                  <dd>Comedy, Crime</dd>
+                  <dt>Year</dt>
+                  <dd>2014</dd>
+                  <dt>Runtime</dt>
+                  <dd>99 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=The%20Grand%20Budapest%20Hotel">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="get-out">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/get-out.jpg" alt="Poster of Get Out" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Get Out</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>7.8</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Horror</li>
+                  <li class="tag">Thriller</li>
+                </ul>
+                <p class="detail-story">A young photographer visits his girlfriend&#x27;s family for a weekend in the countryside and slowly realises that something is deeply wrong.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Jordan Peele</dd>
+                  <dt>Cast</dt>
+                  <dd>Daniel Kaluuya, Allison Williams, Catherine Keener</dd>
+                  <dt>Genre</dt>
+                  <dd>Horror, Thriller</dd>
+                  <dt>Year</dt>
+                  <dd>2017</dd>
+                  <dt>Runtime</dt>
+                  <dd>104 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Get%20Out">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="titanic">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/titanic.jpg" alt="Poster of Titanic" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Titanic</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>7.9</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Romance</li>
+                  <li class="tag">Drama</li>
+                </ul>
+                <p class="detail-story">A young artist and a first-class passenger fall in love aboard the Titanic during its ill-fated first voyage across the Atlantic.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>James Cameron</dd>
+                  <dt>Cast</dt>
+                  <dd>Leonardo DiCaprio, Kate Winslet, Billy Zane</dd>
+                  <dt>Genre</dt>
+                  <dd>Romance, Drama</dd>
+                  <dt>Year</dt>
+                  <dd>1997</dd>
+                  <dt>Runtime</dt>
+                  <dd>194 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Titanic">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+              </div>
+            </article>
+            <article class="detail-panel" id="spirited-away">
+              <div class="detail-poster">
+                <div class="poster">
+                  <img src="images/spirited-away.jpg" alt="Poster of Spirited Away" width="440" height="660" loading="lazy">
+                </div>
+              </div>
+              <div class="detail-info">
+                <p class="eyebrow">Movie details</p>
+                <h2>Spirited Away</h2>
+                <p class="score">
+                  <span class="star">★</span>
+                  <span>8.6</span>
+                  <small>/ 10</small>
+                </p>
+                <ul class="tag-list">
+                  <li class="tag">Animation</li>
+                  <li class="tag">Fantasy</li>
+                </ul>
+                <p class="detail-story">A ten-year-old girl wanders into a world of spirits, where she must work in a bathhouse to save her parents and find her way home.</p>
+                <dl class="facts">
+                  <dt>Director</dt>
+                  <dd>Hayao Miyazaki</dd>
+                  <dt>Cast</dt>
+                  <dd>Rumi Hiiragi, Miyu Irino, Mari Natsuki</dd>
+                  <dt>Genre</dt>
+                  <dd>Animation, Fantasy</dd>
+                  <dt>Year</dt>
+                  <dd>2001</dd>
+                  <dt>Runtime</dt>
+                  <dd>125 min</dd>
+                </dl>
+                <div class="form-actions">
+                  <a class="btn btn-gold" href="search.html?q=Spirited%20Away">Find and Add to Watchlist</a>
+                  <a class="btn" href="reviews.html">Rate This Movie</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col footer-brand">
+          <a class="logo" href="index.html">
+            Cine
+            <span>Match</span>
+          </a>
+          <p>Find a movie you will actually enjoy. Browse, search, save and rate, all in your browser.</p>
+          <p class="small">A student project for Information and Communication Technology at the Institute of Business Management (IoBM).</p>
+        </div>
+        <nav class="footer-col" aria-label="Explore">
+          <h3>Explore</h3>
+          <ul>
+            <li>
+              <a href="index.html">Home</a>
+            </li>
+            <li>
+              <a href="browse.html">Browse Movies</a>
+            </li>
+            <li>
+              <a href="details.html">Movie Details</a>
+            </li>
+            <li>
+              <a href="genres.html">Genres</a>
+            </li>
+            <li>
+              <a href="top-rated.html">Top Rated</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Discover">
+          <h3>Discover</h3>
+          <ul>
+            <li>
+              <a href="new-releases.html">New Releases</a>
+            </li>
+            <li>
+              <a href="compare.html">Compare Movies</a>
+            </li>
+            <li>
+              <a href="search.html">Search</a>
+            </li>
+            <li>
+              <a href="recommendations.html">Recommendations</a>
+            </li>
+            <li>
+              <a href="watchlist.html">My Watchlist</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Community">
+          <h3>Community</h3>
+          <ul>
+            <li>
+              <a href="reviews.html">Ratings and Reviews</a>
+            </li>
+            <li>
+              <a href="people.html">Actors and Directors</a>
+            </li>
+            <li>
+              <a href="news.html">Movie News and Blog</a>
+            </li>
+            <li>
+              <a href="suggest.html">Suggest a Movie</a>
+            </li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Help">
+          <h3>Help</h3>
+          <ul>
+            <li>
+              <a href="about.html">About and Contact</a>
+            </li>
+            <li>
+              <a href="faq.html">FAQ and Help</a>
+            </li>
+            <li>
+              <a href="login.html">Login / Sign Up</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom container">
+        <p>© 2026 CineMatch. Built by Ibrahim, Anvisha, Saad and Naveen with HTML, CSS and JavaScript.</p>
+        <p>Movie posters belong to their respective studios and are shown for educational use only.</p>
+      </div>
+    </footer>
+  </body>
+</html>
